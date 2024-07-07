@@ -1,5 +1,3 @@
-## Installation
-
 Load the stable Album in current stable Pharo with:
 
 ```Smalltalk
