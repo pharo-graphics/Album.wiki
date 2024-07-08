@@ -4,14 +4,11 @@ Load the stable Album in current stable Pharo with:
 Metacello new
 	baseline: 'Album';
 	repository: 'github://pharo-graphics/Album:master/src';
-	onConflictUseIncoming;
 	load
 ```
 
-Add Album to your project Baseline with:
+Add this project to your Baseline with:
 
 ```Smalltalk
-spec baseline: 'Album' with: [ spec repository: 'github://pharo-graphics/Album:master/src' ].
+spec baseline: 'Album' with: [ spec repository: 'github://pharo-graphics/Album:v0.1.0/src' ].
 ```
-
-For development, replace `master` by `dev` in previous code.
