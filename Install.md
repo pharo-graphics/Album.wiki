@@ -10,5 +10,5 @@ Metacello new
 Add this project to your Baseline with:
 
 ```Smalltalk
-spec baseline: 'Album' with: [ spec repository: 'github://pharo-graphics/Album:v0.6.0/src' ].
+spec baseline: 'Album' with: [ spec repository: 'github://pharo-graphics/Album:v0.7.0/src' ].
 ```
